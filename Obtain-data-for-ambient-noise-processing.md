@@ -1,6 +1,6 @@
-This should be straightforward on the department system, so long as you have the latest version of IRIS FETCH.  
+This should be straightforward on the department system, so long as you have the latest version of IRIS DataFetch. The scripts for this part should be found in Fetch.
 
-Edit the script **Get_Prep_Data.sh** with your desired networks/region/time parameters. Also input the full path to the directory where you want the data to go. 
+Edit the script **Get_Prep_Data_All.sh** with your desired networks/region/time parameters. Also input the full path to the directory where you want the data to go. 
 
 This script loops through all day combinations and used IRIS FetchData to obtain the waveforms and instrument response files for all stations. SAC files are produced and a list of all the SAC files is made.  
 
