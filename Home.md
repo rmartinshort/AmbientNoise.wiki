@@ -11,6 +11,7 @@ Also note that you will need the following installed in order for these codes to
 ObspyDMT to fetch continuous data. To obtain, download the latest version of the script from https://seiscode.iris.washington.edu/projects/ws-fetch-scripts/wiki and set the appropriate path. Note that this gets updated regularly and that old versions of the script might fail to download all the requested data.   
 - mseed2sac code, obtainable from https://github.com/iris-edu/mseed2sac. This should be easy to compile - just type ‘make all’ and then set the path.    
 - The Generic Mapping Tools (v5+). Note that some scripts were written for v4, so you may need to updated them. 
+- Seismic Analysis Code (SAC). 
 
 
  
