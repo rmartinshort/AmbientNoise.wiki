@@ -5,17 +5,17 @@ The next step is to use the phase velocity inversion code to invert these statio
 
 Go to the output directory from the previous step and make a file called contour.ctr, an example of which is shown below. This defines the model box where the inversion is to be done 
 
-100.0 10.0 
-4 
-196.0 56.0 
-196.0 70.5 
-231.0 70.5 
-231.0 56.0 
-4 
-1    2 
-2    3 
-3    4 
-4    1 
+100.0 10.0    
+4    
+196.0 56.0    
+196.0 70.5    
+231.0 70.5   
+231.0 56.0   
+4     
+1    2    
+2    3    
+3    4    
+4    1    
 
 Copy the scripts **Run_TomoLoop.sh** and **Run_Tomo.sh** to this directory. 
 
