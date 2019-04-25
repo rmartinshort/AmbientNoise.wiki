@@ -29,16 +29,16 @@ Use the scripts **AutoTomoLoop.py**, **Run_TomoLoop_auto.sh** and **Run_Tomo_aut
 
 The outputs from itomo are as follows:  
 
-data[period]s_[gp/ph].txt_[period].1 : file in format lon lat vel 
+data[period]s_[gp/ph].txt_[period].1 : file in format lon lat vel  
 
-Examples of the other files (at period of 37 s) 
+Examples of the other files (at period of 37 s)  
 data37s_ph.txt 
-data37s_ph.txt_37.1_%_ 
-data37s_ph.txt_37.azi 
-data37s_ph.txt_37.prot 
-data37s_ph.txt_37.rea 
-data37s_ph.txt_37.res 
-data37s_ph.txt_37.resid 
+data37s_ph.txt_37.1_%_  
+data37s_ph.txt_37.azi  
+data37s_ph.txt_37.prot  
+data37s_ph.txt_37.rea  
+data37s_ph.txt_37.res  
+data37s_ph.txt_37.resid   
 
 Temp_data19s_gp.txt.grd - netcdf file generated from the .1 output 
 
