@@ -1,0 +1,7 @@
+### [[Home]]
+### [[Obtain data for ambient noise processing]]
+### [[Generate month long cross correlations]]
+### [[Stack the month long correlations]]
+### [[Measure dispersion characteristics (FTAN step)]]
+### [[Select dispersion curves for the phase velocity inversion]]
+### [[Inversion for phase velocities and checkerboard tests]]
