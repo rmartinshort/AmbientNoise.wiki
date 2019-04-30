@@ -11,7 +11,7 @@ Phase_observations.sh / Phase_observations_pert.sh / map_phase_vel.sh.
 
 GMT scripts for plotting the phase velocity maps. See comments in the scripts for more information.   
 
-- ** Generate_colscheme.py **    
+- **Generate_colscheme.py**    
  
 Called from the plotting scripts to generate a colorscheme that spans the selected min-max color values.  
 
